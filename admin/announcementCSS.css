@@ -1,0 +1,113 @@
+        /*announcements CSS*/
+        
+        .announcement-exit-btn {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: #f44336;
+            color: #fff;
+            border: none;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            cursor: pointer;
+            font-size: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            line-height: 0;
+            z-index: 10;
+        }
+        
+        .announcement-sidebar {
+            width: 30%;
+            background-color: #e0f4f7;
+            padding: 10px;
+            box-sizing: border-box;
+            border-right: 2px solid #c8e1e8;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            overflow-y: auto;
+            height: 100%;
+        }
+        
+        .announcement-item {
+            background-color: #a5d6d9;
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .announcement-item:hover {
+            background-color: #82c4c9;
+        }
+        
+        .announcement-content {
+            width: 70%;
+            padding: 20px;
+            background-color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: flex-start;
+            gap: 15px;
+            overflow-y: auto;
+            height: 100%;
+            box-sizing: border-box;
+        }
+        
+        .announcement-content h2 {
+            color: #333;
+            margin-bottom: 0;
+            width: 100%;
+            word-wrap: break-word;
+        }
+        
+        .announcement-content p {
+            color: #555;
+            font-size: 15px;
+            width: 100%;
+            word-wrap: break-word;
+            white-space: pre-wrap; /* Preserves line breaks */
+            margin: 0;
+        }
+        
+        .announcement-date {
+            color: #888;
+            font-size: 12px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+        }
+        
+        /* Scrollbar Styling */
+        .announcement-sidebar::-webkit-scrollbar,
+        .announcement-content::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        .announcement-sidebar::-webkit-scrollbar-thumb,
+        .announcement-content::-webkit-scrollbar-thumb {
+            background-color: #82c4c9;
+            border-radius: 4px;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .announcement-container {
+                width: 95%;
+                height: 80vh;
+            }
+        
+            .announcement-sidebar {
+                width: 40%;
+            }
+        
+            .announcement-content {
+                width: 60%;
+                padding: 15px;
+            }
+        }
+        
+        

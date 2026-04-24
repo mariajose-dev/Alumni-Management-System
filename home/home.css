@@ -1,0 +1,175 @@
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Header and Navbar */
+        header {
+            background-color: #f8f8f8;
+            padding: 10px;
+            border-bottom: 2px solid #dcdcdc;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+        }
+
+        header img {
+            height: 80px;
+        }
+
+        .college-name {
+            font-size: 24px;
+            font-weight: bold;
+            color: #b71c1c;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #b71c1c;
+            color: white;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            padding: 10px 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav ul li a:hover {
+            background-color: #b72e2e;
+        }
+
+
+        
+
+        /* Stats Section */
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            padding: 40px 0;
+            background-color: #f4f4f4;
+        }
+
+        .stats .stat {
+            text-align: center;
+        }
+
+        .stats .stat h2 {
+            font-size: 36px;
+            margin: 0;
+            color: #b71c1c;
+        }
+
+        .stats .stat p {
+            font-size: 18px;
+            margin: 5px 0;
+            color: #333;
+        }
+
+        /* Placement Section */
+        .placement {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .placement h2 {
+            color: #0044cc;
+            margin-bottom: 20px;
+        }
+
+        .placement .partners {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .partners img {
+            margin: 10px;
+            max-height: 80px;
+            max-width: 100px;
+        }
+
+        /* Placed Students */
+        .students {
+            padding: 40px;
+            text-align: center;
+        }
+
+        .students h2 {
+            margin-bottom: 20px;
+            color: #0044cc;
+        }
+
+        .students .student-list {
+            display: flex;
+            justify-content: center;
+        }
+
+        .student-list .student {
+            background-color: #f4f4f4;
+            padding: 20px;
+            margin: 10px;
+            border-radius: 8px;
+            max-width: 200px;
+            text-align: center;
+        }
+
+        .student-list .student img {
+            border-radius: 50%;
+            width: 100px;
+            height: 100px;
+        }
+
+        .student-list .student p {
+            margin: 10px 0;
+        }
+
+        /* Gallery Section */
+        .gallery {
+            padding: 40px 20px;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+
+        .gallery h2 {
+            color: #0044cc;
+            margin-bottom: 20px;
+        }
+
+        .gallery .gallery-grid {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .gallery .gallery-grid img {
+            margin: 10px;
+            max-width: 300px;
+            border-radius: 8px;
+            height: auto;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            width: 100%;
+            bottom: 0;
+        }
+ 
